@@ -1,4 +1,6 @@
-Welcome to the SignupPage wiki!
+Welcome to the SignupPage wiki!<br>
 Screenshot Of  Output<br>
 ![image](https://github.com/user-attachments/assets/d44d54d8-5d59-48c3-a526-4548e27b7137)
+![image](https://github.com/user-attachments/assets/d21fb985-c8c9-4308-9d60-a5a37498a713)
+
 
